@@ -1,1 +1,1 @@
-
+print("game assistant initialised")
